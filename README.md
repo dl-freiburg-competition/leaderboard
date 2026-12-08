@@ -1,0 +1,24 @@
+# DL WS 2026/27 Competition: Flower Classification
+
+Every push to main is evaluated on our hidden test set within a few minutes; the result also appears on the pushed commit.
+
+A push whose evaluation succeeds for at least one track is a submission; every team has 5. Teams with a submission before 23.12.2026 get 1 more (Christmas bonus). Failed evaluations do not count.
+
+The tables show the best accuracy of each team per track, and the submission it comes from. Equal accuracies are ranked by which was reached first.
+
+`sample_baseline` is not a team but the model from sample_submission.zip in your repository, to show what a submission scores. It has no rank.
+
+Deadline: 03.02.2027 23:59 CET.
+
+Last change: 2026-12-08 11:30 UTC
+
+## Fast networks (fewer than 100,000 parameters)
+
+| Rank | Team | Best accuracy | Parameters | Submission | Commit | Pushed (UTC) | Submissions used |
+|---:|---|---:|---:|---:|---|---|---:|
+| – | `sample_baseline` | 35.68% | 90,625 | 1 | `db1b72a` | 2026-12-08 10:32 | 1 of 6 |
+
+## Large networks (fewer than 25,000,000 parameters)
+
+No results yet.
+
