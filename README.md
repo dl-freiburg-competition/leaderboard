@@ -10,12 +10,13 @@ The tables show the best accuracy of each team per track, and the submission it 
 
 Deadline: 03.02.2027 23:59 CET.
 
-Last change: 2026-12-08 11:30 UTC
+Last change: 2026-12-15 14:09 UTC
 
 ## Fast networks (fewer than 100,000 parameters)
 
 | Rank | Team | Best accuracy | Parameters | Submission | Commit | Pushed (UTC) | Submissions used |
 |---:|---|---:|---:|---:|---|---|---:|
+| 1 | `touching-grass-is-necessary` | 74.89% | 94,869 | 1 | `06d0690` | 2026-12-15 13:56 | 1 of 6 |
 | – | `sample_baseline` | 35.68% | 90,625 | 1 | `db1b72a` | 2026-12-08 10:32 | 1 of 6 |
 
 ## Large networks (fewer than 25,000,000 parameters)
