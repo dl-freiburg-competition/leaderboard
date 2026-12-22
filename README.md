@@ -10,7 +10,7 @@ The tables show the best accuracy of each team per track, and the submission it 
 
 Deadline: 03.02.2027 23:59 CET.
 
-Last change: 2026-12-18 17:01 UTC
+Last change: 2026-12-22 12:19 UTC
 
 ## Fast networks (fewer than 100,000 parameters)
 
@@ -18,13 +18,15 @@ Last change: 2026-12-18 17:01 UTC
 |---:|---|---:|---:|---:|---|---|---:|
 | 1 | `touching-grass-is-necessary` | 92.51% | 98,729 | 4 | `687ecc9` | 2026-12-18 17:00 | 4 of 6 |
 | 2 | `snail` | 90.01% | 97,853 | 2 | `8123fd7` | 2026-12-17 12:05 | 2 of 6 |
-| 3 | `doritos` | 83.11% | 94,761 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
+| 3 | `puranpoli-ani-modak` | 88.11% | 96,270 | 1 | `0ee2983` | 2026-12-22 12:14 | 1 of 6 |
+| 4 | `doritos` | 83.11% | 94,761 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
 | – | `sample_baseline` | 35.68% | 90,625 | 1 | `db1b72a` | 2026-12-08 10:32 | 1 of 6 |
 
 ## Large networks (fewer than 25,000,000 parameters)
 
 | Rank | Team | Best accuracy | Parameters | Submission | Commit | Pushed (UTC) | Submissions used |
 |---:|---|---:|---:|---:|---|---|---:|
-| 1 | `snail` | 98.97% | 21,593,489 | 2 | `8123fd7` | 2026-12-17 12:05 | 2 of 6 |
-| 2 | `doritos` | 93.54% | 21,293,393 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
+| 1 | `puranpoli-ani-modak` | 99.12% | 21,643,409 | 1 | `0ee2983` | 2026-12-22 12:14 | 1 of 6 |
+| 2 | `snail` | 98.97% | 21,593,489 | 2 | `8123fd7` | 2026-12-17 12:05 | 2 of 6 |
+| 3 | `doritos` | 93.54% | 21,293,393 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
 
