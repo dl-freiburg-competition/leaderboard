@@ -10,7 +10,7 @@ The tables show the best accuracy of each team per track, and the submission it 
 
 Deadline: 03.02.2027 23:59 CET.
 
-Last change: 2026-12-22 23:47 UTC
+Last change: 2026-12-23 19:14 UTC
 
 ## Fast networks (fewer than 100,000 parameters)
 
@@ -22,8 +22,9 @@ Last change: 2026-12-22 23:47 UTC
 | 4 | `pip-install` | 87.81% | 99,591 | 1 | `d21e96d` | 2026-12-22 16:40 | 1 of 6 |
 | 5 | `still-training` | 87.67% | 98,225 | 1 | `22fe3be` | 2026-12-22 19:28 | 1 of 6 |
 | 6 | `doritos` | 83.11% | 94,761 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
+| 7 | `dart-lovers` | 76.80% | 97,809 | 1 | `a026765` | 2026-12-23 19:12 | 1 of 6 |
 | – | `sample_baseline` | 35.68% | 90,625 | 1 | `db1b72a` | 2026-12-08 10:32 | 1 of 6 |
-| 7 | `lonely-neuron` | 35.68% | 90,625 | 1 | `595ed46` | 2026-12-22 23:46 | 1 of 6 |
+| 8 | `lonely-neuron` | 35.68% | 90,625 | 1 | `595ed46` | 2026-12-22 23:46 | 1 of 6 |
 
 ## Large networks (fewer than 25,000,000 parameters)
 
