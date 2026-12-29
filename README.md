@@ -10,7 +10,7 @@ The tables show the best accuracy of each team per track, and the submission it 
 
 Deadline: 03.02.2027 23:59 CET.
 
-Last change: 2026-12-28 18:46 UTC
+Last change: 2026-12-29 02:00 UTC
 
 ## Fast networks (fewer than 100,000 parameters)
 
@@ -35,6 +35,7 @@ Last change: 2026-12-28 18:46 UTC
 | 3 | `snail` | 98.97% | 21,593,489 | 2 | `8123fd7` | 2026-12-17 12:05 | 2 of 6 |
 | 4 | `touching-grass-is-necessary` | 98.97% | 21,600,017 | 5 | `8c58b67` | 2026-12-27 23:23 | 5 of 6 |
 | 5 | `mr-bean` | 98.83% | 21,750,545 | 1 | `2ecd092` | 2026-12-25 15:52 | 1 of 5 |
-| 6 | `still-training` | 96.92% | 17,949,059 | 2 | `058e852` | 2026-12-27 00:53 | 2 of 6 |
-| 7 | `doritos` | 93.54% | 21,293,393 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
+| 6 | `dl-dynasty` | 98.83% | 22,069,265 | 1 | `10e097c` | 2026-12-29 01:53 | 1 of 5 |
+| 7 | `still-training` | 96.92% | 17,949,059 | 2 | `058e852` | 2026-12-27 00:53 | 2 of 6 |
+| 8 | `doritos` | 93.54% | 21,293,393 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
 
