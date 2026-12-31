@@ -10,15 +10,15 @@ The tables show the best accuracy of each team per track, and the submission it 
 
 Deadline: 03.02.2027 23:59 CET.
 
-Last change: 2026-12-29 11:25 UTC
+Last change: 2026-12-30 23:59 UTC
 
 ## Fast networks (fewer than 100,000 parameters)
 
 | Rank | Team | Best accuracy | Parameters | Submission | Commit | Pushed (UTC) | Submissions used |
 |---:|---|---:|---:|---:|---|---|---:|
 | 1 | `still-training` | 95.89% | 99,803 | 2 | `058e852` | 2026-12-27 00:53 | 2 of 6 |
-| 2 | `puranpoli-ani-modak` | 94.86% | 98,785 | 3 | `bc50a37` | 2026-12-28 18:38 | 3 of 6 |
-| 3 | `lonely-neuron` | 94.86% | 99,299 | 2 | `0323f21` | 2026-12-29 11:18 | 2 of 6 |
+| 2 | `lonely-neuron` | 95.59% | 99,299 | 3 | `117b417` | 2026-12-30 22:50 | 3 of 6 |
+| 3 | `puranpoli-ani-modak` | 94.86% | 98,785 | 3 | `bc50a37` | 2026-12-28 18:38 | 3 of 6 |
 | 4 | `touching-grass-is-necessary` | 93.54% | 98,729 | 5 | `8c58b67` | 2026-12-27 23:23 | 5 of 6 |
 | 5 | `pip-install` | 92.95% | 94,252 | 2 | `8e940c7` | 2026-12-27 12:04 | 2 of 6 |
 | 6 | `snail` | 90.01% | 97,853 | 2 | `8123fd7` | 2026-12-17 12:05 | 2 of 6 |
@@ -36,7 +36,15 @@ Last change: 2026-12-29 11:25 UTC
 | 4 | `touching-grass-is-necessary` | 98.97% | 21,600,017 | 5 | `8c58b67` | 2026-12-27 23:23 | 5 of 6 |
 | 5 | `mr-bean` | 98.83% | 21,750,545 | 1 | `2ecd092` | 2026-12-25 15:52 | 1 of 5 |
 | 6 | `dl-dynasty` | 98.83% | 22,069,265 | 1 | `10e097c` | 2026-12-29 01:53 | 1 of 5 |
-| 7 | `lonely-neuron` | 98.83% | 22,070,417 | 2 | `0323f21` | 2026-12-29 11:18 | 2 of 6 |
+| 7 | `lonely-neuron` | 98.83% | 22,070,417 | 2 | `0323f21` | 2026-12-29 11:18 | 3 of 6 |
 | 8 | `still-training` | 96.92% | 17,949,059 | 2 | `058e852` | 2026-12-27 00:53 | 2 of 6 |
 | 9 | `doritos` | 93.54% | 21,293,393 | 2 | `c4b9636` | 2026-12-15 18:15 | 2 of 6 |
+
+## Problems with the latest push
+
+A push counts as a submission only if at least one of its tracks was evaluated. Check your submission before pushing with `python -m src.check_submission`.
+
+| Team | Commit | Counts as submission | Track | Problem |
+|---|---|---|---|---|
+| `lonely-neuron` | `117b417` | 3 | large | timed out after 900 s |
 
