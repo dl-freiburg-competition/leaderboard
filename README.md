@@ -10,14 +10,14 @@ The tables show the best accuracy of each team per track, and the submission it 
 
 Deadline: 03.02.2027 23:59 CET.
 
-Last change: 2026-12-31 15:49 UTC
+Last change: 2027-01-01 00:45 UTC
 
 ## Fast networks (fewer than 100,000 parameters)
 
 | Rank | Team | Best accuracy | Parameters | Submission | Commit | Pushed (UTC) | Submissions used |
 |---:|---|---:|---:|---:|---|---|---:|
-| 1 | `still-training` | 95.89% | 99,803 | 2 | `058e852` | 2026-12-27 00:53 | 2 of 6 |
-| 2 | `lonely-neuron` | 95.59% | 99,299 | 3 | `117b417` | 2026-12-30 22:50 | 4 of 6 |
+| 1 | `lonely-neuron` | 96.18% | 99,299 | 5 | `49f2621` | 2027-01-01 00:39 | 5 of 6 |
+| 2 | `still-training` | 95.89% | 99,803 | 2 | `058e852` | 2026-12-27 00:53 | 2 of 6 |
 | 3 | `puranpoli-ani-modak` | 94.86% | 98,785 | 3 | `bc50a37` | 2026-12-28 18:38 | 3 of 6 |
 | 4 | `touching-grass-is-necessary` | 93.54% | 98,729 | 5 | `8c58b67` | 2026-12-27 23:23 | 5 of 6 |
 | 5 | `pip-install` | 92.95% | 94,252 | 2 | `8e940c7` | 2026-12-27 12:04 | 2 of 6 |
@@ -30,7 +30,7 @@ Last change: 2026-12-31 15:49 UTC
 
 | Rank | Team | Best accuracy | Parameters | Submission | Commit | Pushed (UTC) | Submissions used |
 |---:|---|---:|---:|---:|---|---|---:|
-| 1 | `lonely-neuron` | 99.56% | 10,285,919 | 4 | `b55218e` | 2026-12-31 10:14 | 4 of 6 |
+| 1 | `lonely-neuron` | 99.56% | 10,285,919 | 4 | `b55218e` | 2026-12-31 10:14 | 5 of 6 |
 | 2 | `pip-install` | 99.41% | 22,070,417 | 2 | `8e940c7` | 2026-12-27 12:04 | 2 of 6 |
 | 3 | `puranpoli-ani-modak` | 99.12% | 21,643,409 | 1 | `0ee2983` | 2026-12-22 12:14 | 3 of 6 |
 | 4 | `snail` | 98.97% | 21,593,489 | 2 | `8123fd7` | 2026-12-17 12:05 | 3 of 6 |
